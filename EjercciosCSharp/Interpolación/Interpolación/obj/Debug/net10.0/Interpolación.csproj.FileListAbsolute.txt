@@ -1,0 +1,14 @@
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\bin\Debug\net10.0\Interpolación.exe
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\bin\Debug\net10.0\Interpolación.deps.json
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\bin\Debug\net10.0\Interpolación.runtimeconfig.json
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\bin\Debug\net10.0\Interpolación.dll
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\bin\Debug\net10.0\Interpolación.pdb
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.AssemblyInfoInputs.cache
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.AssemblyInfo.cs
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.csproj.CoreCompileInputs.cache
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.dll
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\refint\Interpolación.dll
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.pdb
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\Interpolación.genruntimeconfig.cache
+C:\Users\Aby\Documents\EjercciosCSharp\Interpolación\Interpolación\obj\Debug\net10.0\ref\Interpolación.dll
